@@ -1,0 +1,37 @@
+# ReelCrop
+
+> ReelCrop is an iPhone app for recording screen playback, cropping the visible frame, trimming video segments, and saving or sharing short clips. It is not a social-link downloader.
+
+## Product facts
+- Platform: iPhone, iOS 17 or later.
+- App Store: https://apps.apple.com/app/id6836251960
+- Workflow: select ReelCrop in iOS Control Center Screen Recording, record playback, crop and trim in ReelCrop, export, then save to Photos or use the iOS share sheet. Existing videos can also be imported.
+- Free: up to 60 seconds per recording and export; MP4 output includes a ReelCrop watermark.
+- Pro: optional one-time in-app purchase; up to 30 minutes per recording and export, animated crop/zoom, looping GIF and the option to disable the ReelCrop watermark. Current local prices are shown in the App Store.
+- Recording, video analysis, editing and export happen on the iPhone; no ReelCrop account is required.
+- Protected video/audio in some source apps cannot be recorded. ReelCrop does not bypass these restrictions or claim a platform integration.
+- The social-feed screenshots are an original demonstration; ReelCrop screens and MP4 results are real.
+- Product information checked: 2026-12-01.
+
+## Official product pages
+- [English](https://archersmind.github.io/reelcrop/)
+- [简体中文](https://archersmind.github.io/reelcrop/zh-Hans/)
+- [繁體中文](https://archersmind.github.io/reelcrop/zh-Hant/)
+- [日本語](https://archersmind.github.io/reelcrop/ja/)
+- [한국어](https://archersmind.github.io/reelcrop/ko/)
+- [Español](https://archersmind.github.io/reelcrop/es/)
+
+## Task guides
+- [How to record a social video clip on iPhone](https://archersmind.github.io/reelcrop/en/guides/record-social-video-iphone/)
+- [iPhone 如何录下社交媒体中的视频片段](https://archersmind.github.io/reelcrop/zh-Hans/guides/record-social-video-iphone/)
+- [How to crop a screen recording on iPhone](https://archersmind.github.io/reelcrop/en/guides/crop-screen-recording-iphone/)
+- [iPhone 录屏怎么裁掉评论、按钮和黑边](https://archersmind.github.io/reelcrop/zh-Hans/guides/crop-screen-recording-iphone/)
+- [How to trim and share a short video clip on iPhone](https://archersmind.github.io/reelcrop/en/guides/trim-share-video-clip/)
+- [iPhone 视频怎么只保留几秒，再保存或分享](https://archersmind.github.io/reelcrop/zh-Hans/guides/trim-share-video-clip/)
+
+## Support and privacy
+- [Recording setup guide and support](https://archersmind.github.io/reelcrop/support.html)
+- [Privacy policy](https://archersmind.github.io/reelcrop/privacy.html)
+- Contact: ctgtech2036@outlook.com
+
+This file is a supplemental factual index. The linked human-readable pages are the primary product documentation.
